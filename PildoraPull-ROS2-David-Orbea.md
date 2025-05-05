@@ -46,4 +46,12 @@ Nota: --symlink-install sirve para no tener que volver a ejecutar este comando c
 ![image](https://github.com/user-attachments/assets/095c1f1d-3c13-49ce-bda6-b8d080de7ae4)
 
 
+# 4. Crear paquetes de ros2
+
+1.  Ya que tenemos nuestro espacio de trabajo creado previamente, vamos a la carpeta src
+
+```
+cd ~/ros2_ws/src
+```
+
 
