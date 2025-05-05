@@ -32,11 +32,18 @@ Este comando nos crear en home una carpeta que se llama ros2_ws y dentro de esta
 cd/ ros2_ws 
 ```
 ```
-colcon build--symlink-install
+colcon build --symlink-install
 ```
+Nota: --symlink-install sirve para no tener que volver a ejecutar este comando cada vez que hacemos cambio al codido de archivos python. Para archivos en C++ hay que hacer colcon build cada vez que hacemos cambios.
 
 3. Añadir a bash.rc la siguiente linea debajo de la que hemos añadido antes.
 ```
  source ~/ros2_ws/install/local_setup.bash
 ```
+
+4. Estructura final del ws
+
+![image](https://github.com/user-attachments/assets/095c1f1d-3c13-49ce-bda6-b8d080de7ae4)
+
+
 
