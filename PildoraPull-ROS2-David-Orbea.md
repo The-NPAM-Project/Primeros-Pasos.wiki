@@ -12,4 +12,6 @@ sudo apt install terminator
 
 [https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
+# 3. Crear el workspace de ROS
+
 
