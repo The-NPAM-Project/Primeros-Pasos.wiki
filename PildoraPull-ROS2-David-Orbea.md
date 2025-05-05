@@ -25,7 +25,10 @@ source /opt/ros/humble/setup.bash
 ```
 mkdir–p ~/ros2_ws/src
 ```
-2. Añadir a bash.rc la siguiente linea debajo de la que hemos añadido antes.
+Este comando nos crear en home una carpeta que se llama ros2_ws y dentro de esta otra carpeta "src"
+2. Ahora hay que hacer el build del  ws con el siguiente comando. ¿Es muy importante ejecurtarlo desde la carpeta origen del workspace, en el caso de este workspace la carpeta origen es /home/ros2_ws ! 
+
+3. Añadir a bash.rc la siguiente linea debajo de la que hemos añadido antes.
 ```
  source ~/ros2_ws/install/local_setup.bash
 ```
