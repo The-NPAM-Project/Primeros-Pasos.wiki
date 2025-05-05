@@ -13,7 +13,20 @@ sudo apt install terminator
 [https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
 2. Para que nuestro equipo reconozca ROS, se debe añadir en el archivo .bashrc (script de inicio para nuevas terminales)
+Ir al Directorio /home, Ctrl+H (ver archivos ocultos), abrir .bashrc con Text Editor y añadir al final:
+```
+source /opt/ros/humble/setup.bash
+```
+
 
 # 3. Crear el workspace de ROS
 
+1. Abrir un terminal nuevo.
+```
+mkdir–p ~/ros2_ws/src
+```
+2. Añadir a bash.rc la siguiente linea debajo de la que hemos añadido antes.
+```
+ source ~/ros2_ws/install/local_setup.bash
+```
 
