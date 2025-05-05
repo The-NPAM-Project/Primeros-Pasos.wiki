@@ -1,4 +1,4 @@
-# Requisitos previos
+# 1. Requisitos previos
 
 1. Tener un ordenador con ubuntu 22.04 LTS 
 2. Instalar terminator (recomendado)
@@ -6,4 +6,10 @@
 sudo apt install terminator
 
 ```
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhowtoforge.es%2Fcomo-instalar-y-utilizar-terminator-terminal-emulator-en-ubuntu-20-04%2F&psig=AOvVaw0MfHxSnnmwEHrUNZ5J4KqX&ust=1746528118211000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJCe37OSjI0DFQAAAAAdAAAAABAE)
+![](https://howtoforge.es/media/como-instalar-y-utilizar-terminator-terminal-emulator-en-ubuntu-20-04/upload-2.jpg)
+
+# 2. Instalar ROS2 Humble
+
+[https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
+
+
